@@ -1,6 +1,6 @@
 Guild and Commerce has few user commands and many admin commands.
 
-**_Temporary Claim Commands_**
+## **_Temporary Claim Commands_**
 
 **/tempclaim**  temporarily claims the chunk you are standing in.  (alternative to using the gui)
 
@@ -14,7 +14,7 @@ Guild and Commerce has few user commands and many admin commands.
 
 ***
 
-**_Account Commands_**
+## **_Account Commands_**
 
 **/account**  prints to chat your current balance and guild balance
 
@@ -24,7 +24,7 @@ Guild and Commerce has few user commands and many admin commands.
 
 ***
 
-**_Guild Commands_**
+## **_Guild Commands_**
 
 **/guild info**  gives guild information for the chunk you are currently in.
 
@@ -32,7 +32,7 @@ Guild and Commerce has few user commands and many admin commands.
 
 ***
 
-**_Admin Commands_**
+## **_Admin Commands_**
 
 You must be an OP (and OP permissions must at least be lvl2) to use these commands.  works in singleplayer
 
