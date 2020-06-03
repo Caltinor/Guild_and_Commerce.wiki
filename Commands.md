@@ -36,6 +36,8 @@ Guild and Commerce has few user commands and many admin commands.
 
 You must be an OP (and OP permissions must at least be lvl2) to use these commands.  works in singleplayer
 
+**/admin gui**  opens the admin gui.  many of the below commands can be executed via the gui much easier than by command.  some features are only available in the gui.  eventually the below commands will be phased out.
+
 **/admin market [local/global/auction/server]**  the base command for the various markets
 
 -----**list**  prints to chat a list of the items on the market.
