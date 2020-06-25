@@ -16,9 +16,7 @@ Now you can claim land for your empty guild.  take a nice stroll around the area
 
 **"/admin guild claim [guildIDnumber]"**
 
-*IMPORTANT NOTE: never use this command to claim land for a non-empty guild.  you can, but don't.  it adds the land to the guild without adding it to the tax system which will unfairly give guilds land they are not taxed for.*
-
-You can also create multiple empty guilds for various purposes.  I have two on my server "Spawn" and "Dungeon" so that when players enter those territories, it says "Now entering Spawn territory" and "Now entering Dungeon territory"
+You can also create multiple empty guilds for various purposes.  I have two on my server "Spawn" and "Dungeon" so that when players enter those territories, it says "Now entering Spawn territory" and "Now entering Dungeon territory" respectively.
 
 
 # Setting up the Server Market
@@ -30,6 +28,8 @@ The way money gets into your economic system is by using the server market to ta
 the last two parameters are [Is this sale infinitely available]  if "false" this sale will disappear after enough people buy it, and [does this sale give the player the item]  setting to true is how you offer items to players.  Good way to give bottles o' enchanting.
 
 Add as many sales as you see fit to manage your economic balance.
+
+Another way to provide money to players is through Moneybags.  If you are using a trade system from another mod and cannot, or prefer not to, use commands to add to player accounts, then give the player Moneybags instead. Moneybags are created by using the command **"/account withdraw [moneyAmount]"**.  bags only stack if they have the same value, so create exactly what you need for your sales.  an Example use of this would be with the CustomNPCs trader.  It takes items and gives items in return.  the moneybag could be used in either direction. 
 
 # One last Item, The Config
 
