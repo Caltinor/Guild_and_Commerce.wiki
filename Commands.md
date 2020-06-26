@@ -36,13 +36,17 @@ Guild and Commerce has few user commands and many admin commands.
 
 You must be an OP (and OP permissions must at least be lvl2) to use these commands.  works in singleplayer
 
-**/admin gui**  opens the admin gui.  many of the below commands can be executed via the gui much easier than by command.  some features are only available in the gui.  eventually the below commands will be phased out.
+**/gncadmin gui**  opens the admin gui.  many of the below commands can be executed via the gui much easier than by command.  some features are only available in the gui.  eventually the below commands will be phased out.
 
-**/admin market [local/global/auction/server]**  the base command for the various markets
+**/gncadmin moneybag [amount]**   puts a moneybag in your inventory of the amount specified.  does not interact subtract from accounts.
+
+**/gncadmin landreset**  Sets current chunk to all default settings
+
+**/gncadmin market [local/global/auction/server]**  the base command for the various markets
 
 -----**list**  prints to chat a list of the items on the market.
 
------**add <price> [isInfinite] [doesTheBuyerReceiveTheItem]**    adds an item to the server with no account interactions.  Infinite defines if the stock count will never expire or tick down.  doesTheBuyerReceiveTheItem determines if the item is given to the buyer or taken from them in exchange for money.
+-----**add <price> [isInfinite] [doesTheBuyerReceiveTheItem]**    adds an item to the server with no account interactions.  Infinite defines whether the stock count will never expire or tick down.  doesTheBuyerReceiveTheItem determines if the item is given to the buyer or taken from them in exchange for money.
 
 -----**remove [saleID]**  removes an item from the market.  no refunds
 
