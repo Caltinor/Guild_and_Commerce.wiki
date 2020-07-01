@@ -42,17 +42,6 @@ You must be an OP (and OP permissions must at least be lvl2) to use these comman
 
 **/gncadmin landreset**  Sets current chunk to all default settings
 
-**/gncadmin market [local/global/auction/server]**  the base command for the various markets
-
------**list**  prints to chat a list of the items on the market.
-
------**add <price> [isInfinite] [doesTheBuyerReceiveTheItem]**    adds an item to the server with no account interactions.  Infinite defines whether the stock count will never expire or tick down.  doesTheBuyerReceiveTheItem determines if the item is given to the buyer or taken from them in exchange for money.
-
------**remove [saleID]**  removes an item from the market.  no refunds
-
-on auction only  
------**expire [saleID]** closes a bid as it currently stands.
-
 **/admin account [player/guild]** the base command for account interactions
 
 -----**balance [all/playerName]**  lists all the player balances on the server or the specified player
@@ -65,24 +54,4 @@ on auction only
 
 -----**create [name]** creates empty guild with provided name
 
------**listchunks [guildIndex]** lists all the owned chunks by the guild specified by the index  (index obtained from list command)
-
------**set [name/open/tax/permissions]** sub command for changing guild properties
-
-----------**name [guildIndex] [value]**
-
-----------**open [guildIndex] [true/false]**
-
-----------**tax [guildIndex] [decimalOfPercent]**
-
-----------**permissions [guildIndex] [rank 0-3] [newName]**  changes a rank name for the specified rank.
-
------**promote [guildIndex] [playername]**  increase player rank by one
-
------**demote [guildIndex] [Playername]** decrease player rank by one
-
------**list**  list all guilds (this is how you obtain guild indices)
-
 -----**claim [guildIndex]**  claim the currently occupied chunk for the specified guild.  DO NOT USE WITH PLAYER GUILDS.  This command does not interact with taxable variables and will disrupt tax calculations.  This only exists for creating spawn/neutral areas for the server.
-
------**info** same as /guild info command, but longer for those who want to punish their fingers.
