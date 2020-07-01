@@ -2,7 +2,7 @@
 
 after your guild claims its first chunk, that land is considered "Core" land.  any land you claim after that must connect to other core land.  Outposts create and exception to that.
 
-For an soon-to-be-configurable-but-not-yet price of $2000 (plus the price of the land), your guild can claim land anywhere.  Once an outpost is established, expanding on the outpost only costs the land price, and follows the same rules of connectedness as core land.
+For a configurable price of $2000 (plus the price of the land), your guild can claim land anywhere.  Once an outpost is established, expanding on the outpost only costs the land price, and follows the same rules of connectedness as core land.
 
 ## **BEWARE**
 
