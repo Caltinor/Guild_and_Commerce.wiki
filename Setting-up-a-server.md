@@ -10,26 +10,22 @@ If you want your server to have a spawn area that players are unable to buy/edit
 
 **"/admin guild create [name]"**
 
-if you just started your server, the guild ID will probably be "0", but use the command "/admin guild list" to check.  the bracketed number next to the guild name is the ID you will need for the next step.
-
 Now you can claim land for your empty guild.  take a nice stroll around the area you want to protect, and for every chunk you want claimed by this empty guild use the command:
 
-**"/admin guild claim [guildIDnumber]"**
+**"/admin guild claim [guildName]"**
 
 You can also create multiple empty guilds for various purposes.  I have two on my server "Spawn" and "Dungeon" so that when players enter those territories, it says "Now entering Spawn territory" and "Now entering Dungeon territory" respectively.
 
 
 # Setting up the Server Market
 
-The way money gets into your economic system is by using the server market to take items from players and give them money in return.  you can also give items to players in the server market, but it's primary function is to inject money into the economy.  To add a market item that takes items from the player and gives them money,  put the item in your hand (stack size and all attributes are counted, like enchantments) and use the following command
+The way money gets into your economic system is by using the server market to take items from players and give them money in return.  you can also give items to players in the server market, but it's primary function is to inject money into the economy.  To add a market item that takes items from the player and gives them money,  open the admin GUI with **"/gncadmin gui"** and "Add Posting".
 
-**"/admin market server add [moneyAmount] true false"**
-
-the last two parameters are [Is this sale infinitely available]  if "false" this sale will disappear after enough people buy it, and [does this sale give the player the item]  setting to true is how you offer items to players.  Good way to give bottles o' enchanting.
+From here, make sure you are setting the market type to "Server" and you can then begin setting up requests.  If the server requests and item, it is taken and the price is given to the player as the trade.  The items are then deleted.  Conversely, if you setup a sale to give an item to players, they provide money to the server, and an item is created from nothing to give to them.
 
 Add as many sales as you see fit to manage your economic balance.
 
-Another way to provide money to players is through Moneybags.  If you are using a trade system from another mod and cannot, or prefer not to, use commands to add to player accounts, then give the player Moneybags instead. Moneybags are created by using the command **"/account withdraw [moneyAmount]"**.  bags only stack if they have the same value, so create exactly what you need for your sales.  an Example use of this would be with the CustomNPCs trader.  It takes items and gives items in return.  the moneybag could be used in either direction. 
+Another way to provide money to players is through Moneybags.  If you are using a trade system from another mod and cannot, or prefer not to, use commands to add to player accounts, then give the player Moneybags instead. Moneybags are created by using the command **"/gncadmin moneybag [moneyAmount]"**.  bags only stack if they have the same value, so create exactly what you need for your sales.  an Example use of this would be with the CustomNPCs trader.  It takes items and gives items in return.  the moneybag could be used in either direction. 
 
 # One last Item, The Config
 
