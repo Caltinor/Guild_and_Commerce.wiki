@@ -42,7 +42,7 @@ You must be an OP (and OP permissions must at least be lvl2) to use these comman
 
 **/gncadmin landreset**  Sets current chunk to all default settings
 
-**/admin account [player/guild]** the base command for account interactions
+**/gncadmin account [player/guild]** the base command for account interactions
 
 -----**balance [all/playerName]**  lists all the player balances on the server or the specified player
 
@@ -50,7 +50,7 @@ You must be an OP (and OP permissions must at least be lvl2) to use these comman
 
 -----**add [playerName] [amount]**  changes the player's balance by the provided amount.  negative numbers will subtract.
 
-**/admin guild** the base command for guild interactions
+**/gncadmin guild** the base command for guild interactions
 
 -----**create [name]** creates empty guild with provided name
 
