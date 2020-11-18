@@ -14,7 +14,7 @@ To Sublet a chunk, you must first have permission to do so for your guild.  If y
 
 ### renting property
 
-**How to setup:** Set values for both price and interval.  A non-member may then pay per interval to have exclusive access to that chunk.
+**How to setup:** Set values for both price and interval.  A player may then pay per interval to have exclusive access to that chunk.
 
 ***Who has access?:** Only the renter, and only for what the whitelist permits them.  Once rented guild members are no longer permitted access to the land, regardless of rank.  The only exception is that they can disable the renting or change the price/interval.  Once the rental has expired, guild members will have access again.
 
@@ -26,7 +26,7 @@ To Sublet a chunk, you must first have permission to do so for your guild.  If y
 
 ## Whitelisting
 
-whitelisting is the process of defining what blocks and entities can be broken/damaged and/or interacted with.  To do this, you will need a *Whitelister* which you can craft with (ink_sac, stick, paper; shapeless).  With this item in your hand, anything you left or right click will be added to the right list.  
+whitelisting is the process of defining what blocks and entities can be broken/damaged and/or interacted with.  To do this, you will need a *Whitelister* which you can craft with (ink_sac, stick, paper; shapeless).  With this item in your hand, anything you left or right click will be added to the whitelister's list.  
 
 **Left Click:** Toggles Break/Place/Damage for the block/entity you clicked.  If the block/entity was on the list before it changes the setting, if not, it will be added.
 
@@ -37,7 +37,7 @@ whitelisting is the process of defining what blocks and entities can be broken/d
 **Shift + Left Click**  (on a block) will copy the current chunk's whitelist to your whitelister.  This is good for copying large lists where the original whitelister was lost.
 
 
-**Shift + Right Click** (on a block) will set the current whitelister's list to the current chunk.  You must have permission to do so.
+**Shift + Right Click** (on a block) will apply the current whitelister's list to the chunk of the block clicked.  You must have permission to do so.
 
 
 Once you have a whitelist on a chunk, you can modify existing properties via the sublet menu if needed.  the **Break** setting defines whether that entity can take damage, or the block can be placed/broken.  the **Interact** setting defines whether or not an entity or block can be interacted with.  for example you could have "Cow: No, Yes" in which case you could milk a cow but not damage it.
