@@ -1,5 +1,7 @@
 Guild and Commerce has few user commands and many admin commands.
 
+*as of 1.2.7 aliases for commands have been implement.  aliases are listed in parentheses*
+
 ## **_Temporary Claim Commands_**
 
 **/tempclaim**  temporarily claims the chunk you are standing in.  (alternative to using the gui)
@@ -16,11 +18,13 @@ Guild and Commerce has few user commands and many admin commands.
 
 ## **_Account Commands_**
 
+(`/account` or `/acct` or `/a`)
+
 **/account**  prints to chat your current balance and guild balance
 
-**/account deposit** deposits ALL moneybags in your inventory into your account.
+**/account deposit** (`/a dep`) deposits ALL moneybags in your inventory into your account.
 
-**/account withdraw [amount]** puts a moneybag item into your account for the amount entered
+**/account withdraw [amount]** (`/a wit ###) puts a moneybag item into your account for the amount entered
 
 ***
 
@@ -36,6 +40,8 @@ Guild and Commerce has few user commands and many admin commands.
 
 You must be an OP (and OP permissions must at least be lvl2) to use these commands.  works in singleplayer
 
+(`/gncadmin` or `/admin`)
+
 **/gncadmin gui**  opens the admin gui.  many of the below commands can be executed via the gui much easier than by command.  some features are only available in the gui.  eventually the below commands will be phased out.
 
 **/gncadmin moneybag [amount]**   puts a moneybag in your inventory of the amount specified.  does not interact subtract from accounts.
@@ -43,8 +49,6 @@ You must be an OP (and OP permissions must at least be lvl2) to use these comman
 **/gncadmin landreset**  Sets current chunk to all default settings
 
 **/gncadmin account [player/guild]** the base command for account interactions
-
------**balance [all/playerName]**  lists all the player balances on the server or the specified player
 
 -----**set [playerName] [amount]**  sets the specified player's account to the specified value
 
