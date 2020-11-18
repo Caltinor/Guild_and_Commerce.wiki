@@ -24,7 +24,7 @@ Guild and Commerce has few user commands and many admin commands.
 
 **/account deposit** (`/a dep`) deposits ALL moneybags in your inventory into your account.
 
-**/account withdraw [amount]** (`/a wit ###) puts a moneybag item into your account for the amount entered
+**/account withdraw [amount]** (`/a wit ###`) puts a moneybag item into your account for the amount entered
 
 ***
 
