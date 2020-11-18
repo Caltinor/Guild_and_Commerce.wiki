@@ -48,8 +48,9 @@ Guilds incur taxes on all outpost land and any core claims over their chunk-per-
 core_taxable_chunk_count = # of chunks over chunk-per-member limit
 taxable_chunk_count = outpost_chunk_count + core_taxable_chunk_count
 tax_proportion = taxable_chunk_count / (core_chunk_count + outpost_chunk_count)
-taxable_value = sum of all land values for core and outpost chunks
-tax_charged = tax_proportion * taxable_value
+guild_worth = sum of all land values for core and outpost chunks
+taxable_worth = tax_proportion * guild_worth
+tax_charged = taxable_worth * server_tax_rate
 ```
 One note about taxes.  guilds can also set taxes on members.  This takes a portion of their account and transfers it to the guild account. Since this tax applied immediately before the guild's taxes are charged, this is a great way to filter money into the guild account without manually needed to ensure funds exist to pay your taxes.
 
