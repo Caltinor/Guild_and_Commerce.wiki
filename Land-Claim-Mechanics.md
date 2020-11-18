@@ -44,7 +44,8 @@ Outposts allow guilds to claim land that is not connected to the core territory.
 
 Guilds incur taxes on all outpost land and any core claims over their chunk-per-member limit.  This is calculated as follows:
 
-```core_taxable_chunk_count = # of chunks over chunk-per-member limit
+```
+core_taxable_chunk_count = # of chunks over chunk-per-member limit
 taxable_chunk_count = outpost_chunk_count + core_taxable_chunk_count
 tax_proportion = taxable_chunk_count / (core_chunk_count + outpost_chunk_count)
 taxable_value = sum of all land values for core and outpost chunks
