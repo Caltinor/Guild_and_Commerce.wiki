@@ -10,7 +10,7 @@ Temporary claims come in two varieties `Temporary Claims` and `Rentals`
 
 ### **Temporary Claims**  
 
-are the first type that players should be familiar with.  any unowned land *(not owned by a guild or temporarily claimed by another player)* can be claimed for a default 12 hours.  the price is default 10% of the land price.  which by default is $10.  
+are the first type that players should be familiar with.  any unowned land *(not owned by a guild or temporarily claimed by another player)* can be claimed for a default 12 hours.  the price is default 10% of the land price.  which by default costs you $10.  
 
 ***Note: if a guild previously owned the land and the price of the land was raised during that ownership, the temp claim cost may be higher.  be wary of this when temp claiming***
 
@@ -18,7 +18,7 @@ This land belongs exclusively to owner and gives them full access to the chunk d
 
 ### **Rentals**  
 
-Guilds may enable renting of chunks for a price and duration of their choosing.  If a chunk is open for rent, you can look in the sublet menu to see how much the rental cost is and the duration (in hours).  While renting a guild property, you gain sole access to the chunk for as long as you have paid the rental fee.  For example, a guild may rent a chunk for $5 in 1 hour increments.  if you want to secure the plot for 10 hours, you can click `Rent` then click `Extend Time` 9 times to secure 10 hours of coverage for %50.  Like temporary claims, you may add friends to your rental.  Your friends can be anyone, including members of the guild you are renting from.  In fact, one way guild members can gain exclusive access to a chunk is through this method.  More about that when we get to guild land.
+Guilds may enable renting of chunks for a price and duration of their choosing.  If a chunk is open for rent, you can look in the sublet menu to see how much the rental cost is and the duration (in hours).  While renting a guild property, you gain sole access to the chunk for as long as you have paid the rental fee.  For example, a guild may rent a chunk for $5 in 1 hour increments.  if you want to secure the plot for 10 hours, you can click `Rent` then click `Extend Time` 9 times to secure 10 hours of coverage for $50.  Like temporary claims, you may add friends to your rental.  Your friends can be anyone, including members of the guild you are renting from.  In fact, one way guild members can gain exclusive access to a chunk is through this method.  More about that when we get to guild land.
 
 The main difference between temporary claims and rentals is that guilds may setup whitelists on their chunks.  The whitelist determines what you can and cannot do on the chunk while you rent it. for example, they may allow you to use all the blocks (chests, crafting tables, furnaces, etc) but not break or place anything.  Always check that the whitelist is satisfactory before you rent.
 
@@ -58,6 +58,8 @@ As you may have also surmised, a guild that has no outposts and is under it's ch
 
 It will first start to incur debt.  If the debt accrues to equal half or more of the guild's worth, the guild is deleted and all its land is unclaimed.  Paying off debt is an automatic part of the taxation process.  whether debt exists or not, the taxation process will attempt to pay off both the debt and the current tax charge.  Anything unable to be paid is added to the debt.
 
+## Miscellaneous Topics
+
 ### **Converting Outposts**
 
 Outposts can become core land if the two are connected.  Once a core chunk touches an outpost, any player who enters the outpost will trigger a check to see if it touches core land and it will convert.  
@@ -65,3 +67,7 @@ Outposts can become core land if the two are connected.  Once a core chunk touch
 ### **Moving Core Land**
 
 Suppose your guild no longer likes its core location and wants to move to a new location.  There are two ways to do this, but both involve selling/abandoning all of your core land.  The second factor is whether you have outposts or not.  If you do not, then once your land is all sold/abandoned, your guild is like a brand new guild.  Any land you claim at this point will be your first core chunk.  If you do have outposts, then the first outpost you made will become your core chunk and any connected chunks will also become core land.
+
+### **Renting from your own Guild**
+
+Without going into whitlisting permissions too much, if a guild lists a member on a chunk without renting the chunk, that member gets whitelist access to the chunk, and any member above the "min rank" gets full access.  If you, as a guild member, want to secure your own area of guild land and prevent higher ranking members from having access, you can rent chunks from your own guild.  You still have to pay the price, but it is exclusively yours while you possess the rental.  and like rentals you can add whoever you want.
