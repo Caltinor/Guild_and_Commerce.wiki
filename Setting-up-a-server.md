@@ -27,6 +27,10 @@ Add as many sales as you see fit to manage your economic balance.
 
 Another way to provide money to players is through Moneybags.  If you are using a trade system from another mod and cannot, or prefer not to, use commands to add to player accounts, then give the player Moneybags instead. Moneybags are created by using the command **"/gncadmin moneybag [moneyAmount]"**.  bags only stack if they have the same value, so create exactly what you need for your sales.  an Example use of this would be with the CustomNPCs trader.  It takes items and gives items in return.  the moneybag could be used in either direction. 
 
+## Alternate Money System
+
+Another way to get money into the economic system is to use loot bags.  If you are adding items to loot tables or have some other mechanic where you can specify modded items for players to obtain you can use moneybags to do the same.  Example include traders from Custom NPCs or the Lootbags mod.  The moneybage namespace is `gnc:moneybag` if you need the NBT, the value of the moneybag is a double value `"value":100` as an example.
+
 # One last Item, The Config
 
 by default, unowned land is protected, auctions last 3 days, guilds get 9 chunks per player, taxes apply every 12 hours, taxes are 10%, guilds cost 2500 to create, temp claims last 12 hours, each player starts the game with $1000, guilds start with no money, global fees are both 10%, and auction posting fee is 30%
