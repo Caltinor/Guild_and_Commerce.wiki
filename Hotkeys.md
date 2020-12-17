@@ -10,6 +10,10 @@
 
 5 = Permission Manager
 
+D = Deposit MoneyBags
+
+W = Withdraw Menu
+
 
 # **Keys in Chunk Manager**
 
