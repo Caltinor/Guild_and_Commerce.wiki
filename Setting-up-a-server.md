@@ -29,7 +29,7 @@ Another way to provide money to players is through Moneybags.  If you are using 
 
 ## Alternate Money System
 
-Another way to get money into the economic system is to use loot bags.  If you are adding items to loot tables or have some other mechanic where you can specify modded items for players to obtain you can use moneybags to do the same.  Example include traders from Custom NPCs or the Lootbags mod.  The moneybage namespace is `gnc:moneybag` if you need the NBT, the value of the moneybag is a double value `"value":100` as an example.
+Another way to get money into the economic system is to use moneybags.  If you are adding items to loot tables or have some other mechanic where you can specify modded items for players to obtain you can use moneybags to do the same.  Example include traders from Custom NPCs or the Lootbags mod.  The moneybage namespace is `gnc:moneybag` if you need the NBT, the value of the moneybag is a double value `"value":100` as an example.
 
 # One last Item, The Config
 
