@@ -52,3 +52,5 @@ If not, here are the basic steps for setting up a spawn area whitelisting setup.
 **Pro Tip:** if you lose your whitelister item you can copy a chunk's whitelist by crouch+left-click a block in a chunk with a whitelist you want to copy.  
 
 *note: be aware of uncommon interaction cases such as a corpse mod needing players to have interact capabilities if they die in your protected area.*
+
+**As of 1.2.8c you can now use the "Whitelister Sticks" to set the whitelist.  These sticks change the setting as you use them.  use the green stick to enable break/place (left click) and interact (right click) and the red stick to disable.  Every action is applied immediately to the whitelist so changes can be made on the fly.**
